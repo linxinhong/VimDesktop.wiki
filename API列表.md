@@ -24,11 +24,13 @@ ErrorCode|预留用于错误提示代码值，暂没有设置功能
 
 ####SetPlugin(PluginName,Author="",Ver="",Comment="")
 > __功能__：设置插件信息，声明作者、版本号、插件说明等。
+
 > __参数__：
 > * PluginName: 插件名称。
 > * Author: 插件作者名，默认为空。
 > * Ver: 版本号，默认为空。
 > * Comment: 插件说明，默认为空。
+
 > __返回值__：无返回内容。
 
 ####GetPlugin(PluginName)
