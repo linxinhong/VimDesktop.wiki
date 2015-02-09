@@ -2,8 +2,8 @@
 
 这里是VIMD开发的相关文档。
 
-* [API列表]()
+* [API列表](https://github.com/linxinhong/VimDesktop/wiki/API)
 
-* [示例配置]()
+* [示例](https://github.com/linxinhong/VimDesktop/wiki/Example)
 
-* [VIMD热键定义]()
+* [VIMD热键定义](https://github.com/linxinhong/VimDesktop/wiki/Hotkey)
