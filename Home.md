@@ -6,4 +6,4 @@
 
 * [示例](https://github.com/linxinhong/VimDesktop/wiki/Example)
 
-* [VIMD热键定义](https://github.com/linxinhong/VimDesktop/wiki/Hotkey)
+* [VIMD热键定义](https://github.com/linxinhong/VimDesktop/wiki/HotkeyList)
