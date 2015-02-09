@@ -2,6 +2,7 @@
 * * *
 ###Class __vim
 __vim 是vimd中的顶级对象。vimd 具有以下属性
+
 属性|说明
 ----|----
 pluginList|存放插件（plugin）对象，如 vim.pluginList["totalcmd"]返回 "totalcmd" 的插件对象， 具体的plugin 对象请看 class __plugin部分。
@@ -242,6 +243,7 @@ ErrorCode|预留用于错误提示代码值，暂没有设置功能
 * * *
 ###Class __win
 __win 窗口对象。在vimd中，每个程序都对应窗口对象。只有当前程序是在vimd中定义过的窗口对象，vimd才会执行模式及热键判断。
+
 属性|说明
 ----|----
 class|程序的[ahk_class](http://ahkcn.github.io/docs/misc/WinTitle.htm#ahk_class)，如ahk_class TTOTAL_CMD。
@@ -298,6 +300,7 @@ HideInfoFunc|（内部函数）隐藏提示热键信息的函数。默认为hide
 * * *
 ###Class __Mode
 每个窗口对象中有多个模式，模式对象主要用于判断热键执行什么动作。
+
 属性|说明
 ----|----
 name|模式名称。
@@ -329,6 +332,7 @@ modeFucntion|切换模式执行的函数名。
 * * *
 ###Class __Action
 动作对象支持ahk的标签（Label）、函数（function）、命令行（cmdLine）、热字串（HotString）。
+
 属性|说明
 ----|----
 Name|动作名称。
