@@ -17,7 +17,9 @@ ErrorCode|预留用于错误提示代码值，暂没有设置功能
 
 ####LoadPlugin(PluginName)
 > __功能__：加载插件，vimd保存相应的Plugin对象，然后转到(GoSub)PluginName对应的Label。
+>
 > __参数__：PluginName -> 插件名称。
+>
 > __返回值__：无返回内容，如果出错，会有Msgbox提示
 
 ####SetPlugin(PluginName,Author="",Ver="",Comment="")
